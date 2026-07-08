@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 🌻</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(#fffbe6,#ffeaa7);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+.card{
+    text-align:center;
+    animation:aparecer 2s ease;
+}
+
+h1{
+    color:#d68910;
+    font-size:3rem;
+    animation:latir 1.5s infinite;
+}
+
+.bouquet{
+    font-size:90px;
+    animation:flotar 2s ease-in-out infinite;
+}
+
+@keyframes flotar{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+@keyframes latir{
+    50%{transform:scale(1.05);}
+}
+
+@keyframes aparecer{
+    from{opacity:0;transform:scale(.7);}
+    to{opacity:1;transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="bouquet">🌻💐🌻</div>
+    <h1>Eres demasiado hermosa 💛</h1>
+    <p>Solo quería recordártelo.</p>
+</div>
+
+</body>
+</html> 
